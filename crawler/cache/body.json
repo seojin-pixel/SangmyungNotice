@@ -928,5 +928,47 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "770779": {
+  "deadline": "2026-12-02",
+  "start": "2026-12-02",
+  "evidence": "1. 일시: 2026. 12. 2.(수) 12:00~13:00",
+  "hasText": true
+ },
+ "770777": {
+  "deadline": "2027-01-10",
+  "start": "2027-01-10",
+  "evidence": "연수기간: 2027년 1월 10일(일) - 2027년 1월 16일(토)",
+  "hasText": true
+ },
+ "770776": {
+  "deadline": "2027-01-10",
+  "start": "2027-01-10",
+  "evidence": "연수기간: 2027년 1월 10일(일) - 2027년 1월 16일(토)",
+  "hasText": true
+ },
+ "770774": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770770": {
+  "deadline": "2026-12-18",
+  "start": "2026-11-23",
+  "evidence": "1. 설문기간: 2026.11.23.(월) ~ 12.18.(금)",
+  "hasText": true
+ },
+ "770754": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770752": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
  }
 }
