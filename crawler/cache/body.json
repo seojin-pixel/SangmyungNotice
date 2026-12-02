@@ -1006,5 +1006,53 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "770886": {
+  "deadline": "2026-12-20",
+  "start": "2026-12-15",
+  "evidence": "교육 일정 및 시간 2026. 12.15.(화) ~ 2027.01.29.(금) / 트랙별 총 280시간",
+  "hasText": true
+ },
+ "770878": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770867": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770865": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770856": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770853": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770852": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770849": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
  }
 }
