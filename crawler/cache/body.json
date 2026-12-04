@@ -1084,5 +1084,41 @@
   "start": "2026-12-03",
   "evidence": "5. 수강기간: 2026. 12. 3.~2026. 12. 31.",
   "hasText": true
+ },
+ "770960": {
+  "deadline": "2026-12-31",
+  "start": "2026-12-03",
+  "evidence": "조사기간: 2026. 12. 3.(목)~12. 31.(목) <4주>",
+  "hasText": true
+ },
+ "770952": {
+  "deadline": "2026-12-31",
+  "start": "2026-12-03",
+  "evidence": "조사기간: 2026. 12. 3.(목)~12. 31.(목)",
+  "hasText": true
+ },
+ "770951": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770949": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770947": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770935": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
  }
 }
