@@ -1054,5 +1054,35 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "770911": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770909": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770908": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "770905": {
+  "deadline": "2026-12-17",
+  "start": null,
+  "evidence": "○ 모집 기간: ~2026.12.17(목)",
+  "hasText": true
+ },
+ "770901": {
+  "deadline": "2026-12-20",
+  "start": "2026-12-03",
+  "evidence": "5. 수강기간: 2026. 12. 3.~2026. 12. 31.",
+  "hasText": true
  }
 }
