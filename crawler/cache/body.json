@@ -1144,5 +1144,23 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "771052": {
+  "deadline": "2026-12-18",
+  "start": null,
+  "evidence": "나. 접수기간: 2027. 12. 9.(수) ~ 12. 18.(금) 18:00",
+  "hasText": true
+ },
+ "771028": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771026": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
  }
 }
