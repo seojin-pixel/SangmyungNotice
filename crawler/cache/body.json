@@ -1162,5 +1162,35 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "771075": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771074": {
+  "deadline": "2026-12-20",
+  "start": null,
+  "evidence": "활동기간: 2026. 12. 21.(월) ~ 2027. 1. 15.(금)",
+  "hasText": true
+ },
+ "771067": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771061": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771059": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
  }
 }
