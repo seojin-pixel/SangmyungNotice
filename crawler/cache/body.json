@@ -1210,5 +1210,17 @@
   "start": "2026-12-10",
   "evidence": "4. 모집기간: 2026. 12. 10.(수)~2026. 12. 14.(월)",
   "hasText": true
+ },
+ "771100": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771098": {
+  "deadline": "2026-12-23",
+  "start": null,
+  "evidence": "○ 모집 기간: ~2026.12.23(수)",
+  "hasText": true
  }
 }
