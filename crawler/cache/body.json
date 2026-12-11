@@ -1222,5 +1222,59 @@
   "start": null,
   "evidence": "○ 모집 기간: ~2026.12.23(수)",
   "hasText": true
+ },
+ "771135": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771132": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771130": {
+  "deadline": "2026-12-14",
+  "start": null,
+  "evidence": "응답기간 : ~ 2026. 12. 14.(",
+  "hasText": true
+ },
+ "771121": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771119": {
+  "deadline": "2026-12-31",
+  "start": "2026-12-07",
+  "evidence": "o 모집 기간 : 2026.12.7.(월) ~ 31.(목)",
+  "hasText": true
+ },
+ "771118": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771117": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771115": {
+  "deadline": "2026-12-31",
+  "start": "2026-12-28",
+  "evidence": "■ 일정 12/28~12/31 오리엔테이션 → 1월 진단·교육·시장검증 → 1/27(수) IR DECK 제출 → 2월 초 데모데이",
+  "hasText": true
+ },
+ "771114": {
+  "deadline": "2026-12-20",
+  "start": "2026-12-07",
+  "evidence": "· 접수기간: 2026. 12. 7.(월) ~ 12. 20.(일) 23:59",
+  "hasText": true
  }
 }
