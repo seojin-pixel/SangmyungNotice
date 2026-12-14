@@ -1276,5 +1276,17 @@
   "start": "2026-12-07",
   "evidence": "· 접수기간: 2026. 12. 7.(월) ~ 12. 20.(일) 23:59",
   "hasText": true
+ },
+ "771155": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771139": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
  }
 }
