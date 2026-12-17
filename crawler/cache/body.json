@@ -1312,5 +1312,17 @@
   "start": null,
   "evidence": "관심 있는 학생은 기한 내 지원 바랍니다. 가. 지원자격: 2027. 7. 1. 기준 25세 이하(학부), 35세 이하(대학원)의 영어 능통자",
   "hasText": true
+ },
+ "771224": {
+  "deadline": "2027-01-07",
+  "start": null,
+  "evidence": "○ 모집 기간: ~2027. 1. 7.(목)",
+  "hasText": true
+ },
+ "771216": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
  }
 }
