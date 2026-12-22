@@ -1348,5 +1348,29 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "771316": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771313": {
+  "deadline": "2027-01-01",
+  "start": "2027-01-01",
+  "evidence": "※ 본인 활동 사진 촬영 후 이메일 제출(추후 이메일 안내) 1. 일시: 2027. 1. 1.(금) 6:00~9:00(오전)",
+  "hasText": true
+ },
+ "771310": {
+  "deadline": "2027-01-15",
+  "start": null,
+  "evidence": "2) 온라인 지원 접수 마감: 2027.1.15.(금) 14:00까지 (중앙유럽표준시 기준)",
+  "hasText": true
+ },
+ "771309": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
  }
 }
