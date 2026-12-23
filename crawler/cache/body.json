@@ -1372,5 +1372,35 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "771345": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771340": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771334": {
+  "deadline": "2027-01-07",
+  "start": null,
+  "evidence": "○ 모집 기간: ~2027. 1. 7.(목)",
+  "hasText": true
+ },
+ "771327": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771326": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
  }
 }
