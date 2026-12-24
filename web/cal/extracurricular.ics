@@ -7,7 +7,7 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:main-771246@gongjikok
-DTSTAMP:20261223T134427Z
+DTSTAMP:20261224T055943Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[충남앵커공유대학] 미래모빌리티융합시스템전
@@ -25,7 +25,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:main-771130@gongjikok
-DTSTAMP:20261223T134427Z
+DTSTAMP:20261224T055943Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[교육혁신추진팀] 2026-2 캡스톤디자인 만족도 조
@@ -42,7 +42,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:main-771074@gongjikok
-DTSTAMP:20261223T134427Z
+DTSTAMP:20261224T055943Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:[앵커사업팀] 탄소중립 활성화 지원 '지구의 내일
@@ -59,7 +59,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:main-771061@gongjikok
-DTSTAMP:20261223T134427Z
+DTSTAMP:20261224T055943Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[충남앵커공유대학] 미래모빌리티융합시스템전
@@ -77,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:main-771059@gongjikok
-DTSTAMP:20261223T134427Z
+DTSTAMP:20261224T055943Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[충남앵커공유대학] 미래모빌리티융합시스템전
@@ -95,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:main-770552@gongjikok
-DTSTAMP:20261223T134427Z
+DTSTAMP:20261224T055943Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:[충남앵커공유대학] 디스플레이-반도체 특강 안
@@ -111,28 +111,8 @@ DESCRIPTION:내일 마감
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:main-770537@gongjikok
-DTSTAMP:20261223T134427Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:[충남앵커공유대학] 2026학년도 충남앵커공유대학
-  캡스톤 경진대회 개최 및 참가 신청 변경 안내
-DESCRIPTION:충남앵커공유대학 캡스톤 경진대회가 12월 4일
- (금)에 열려요.\n다른 대회 수상작도 참가할 수 있게 참
- 가 기준이 바뀌었어요.\n네이버폼 신청 후 참가·포스
- 터 신청서를 11/23(월) 9시까지 내요.\n\n원문: https://www.sm
- u.ac.kr/kor/life/notice.do?mode=view&articleNo=770537\n(공지왔수뭉 
- · 마감일은 자동 추정\, 원문 확인 필수)
-URL:https://www.smu.ac.kr/kor/life/notice.do?mode=view&articleNo=770537
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:내일 마감
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:main-770500@gongjikok
-DTSTAMP:20261223T134427Z
+DTSTAMP:20261224T055943Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[교육혁신추진팀] 2026-2 캡스톤디자인 만족도 조
@@ -144,45 +124,6 @@ DESCRIPTION:2026-2 캡스톤디자인 지원과 경진대회 개선을
  r/kor/life/notice.do?mode=view&articleNo=770500\n(공지왔수뭉 · 마
  감일은 자동 추정\, 원문 확인 필수)
 URL:https://www.smu.ac.kr/kor/life/notice.do?mode=view&articleNo=770500
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:내일 마감
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:main-770404@gongjikok
-DTSTAMP:20261223T134427Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:[충남앵커공유대학] 에너지융합전공 특강 안내 (2
- 026. 11. 23.(월) 11시)
-DESCRIPTION:충남앵커사업단이 에너지융합전공 특강을 진
- 행해요.\n2026년 11월 23일(월) 11시에 열려요.\n관심 있는 
- 학생들의 많은 참여를 바라요.\n\n원문: https://www.smu.ac.k
- r/kor/life/notice.do?mode=view&articleNo=770404\n(공지왔수뭉 · 마
- 감일은 자동 추정\, 원문 확인 필수)
-URL:https://www.smu.ac.kr/kor/life/notice.do?mode=view&articleNo=770404
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:내일 마감
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:main-770399@gongjikok
-DTSTAMP:20261223T134427Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:[교육혁신추진팀] 2026-2 캡스톤디자인 경진대회 
- 참가신청 및 결과물 제출 기한 연장
-DESCRIPTION:캡스톤디자인 경진대회 참가신청 기한이 연장
- 됐어요.\n참가신청은 11월 23일 오후 1시까지 학과에 제
- 출해요.\n결과물은 12월 4일까지 내야 하고\, 미제출 시 
- 0점이에요.\n\n원문: https://www.smu.ac.kr/kor/life/notice.do?mode=
- view&articleNo=770399\n(공지왔수뭉 · 마감일은 자동 추정\, 
- 원문 확인 필수)
-URL:https://www.smu.ac.kr/kor/life/notice.do?mode=view&articleNo=770399
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
