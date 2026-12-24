@@ -1420,5 +1420,17 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "771420": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771415": {
+  "deadline": "2027-02-01",
+  "start": null,
+  "evidence": "2) 온라인 지원 접수 마감: 2027.2.1.(월) 14:00까지 (중앙유럽표준시 기준)",
+  "hasText": true
  }
 }
