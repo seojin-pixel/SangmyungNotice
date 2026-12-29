@@ -1462,5 +1462,17 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "771488": {
+  "deadline": "2027-01-10",
+  "start": null,
+  "evidence": "* 제출 기한 : ~2027.01.10.(일)",
+  "hasText": true
+ },
+ "771486": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
  }
 }
