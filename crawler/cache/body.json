@@ -1480,5 +1480,23 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "771540": {
+  "deadline": null,
+  "start": null,
+  "evidence": null,
+  "hasText": true
+ },
+ "771501": {
+  "deadline": "2027-02-10",
+  "start": "2027-01-11",
+  "evidence": "- 수강 가능기간: 2027.01.11.(월) 9:00 ~ 2027.02.10.(수)",
+  "hasText": true
+ },
+ "771500": {
+  "deadline": "2026-12-30",
+  "start": "2026-12-30",
+  "evidence": "1. 모집기간: 2026. 12. 30.(수)~",
+  "hasText": true
  }
 }
