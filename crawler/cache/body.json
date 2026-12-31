@@ -1504,5 +1504,23 @@
   "start": null,
   "evidence": null,
   "hasText": true
+ },
+ "771587": {
+  "deadline": "2027-01-17",
+  "start": null,
+  "evidence": "■ 조사 기간: 2027. 1. 17.(일)까지",
+  "hasText": true
+ },
+ "771581": {
+  "deadline": "2027-01-06",
+  "start": "2027-01-06",
+  "evidence": "1. 일시: 2027. 1. 6.(수) 9:30~13:30",
+  "hasText": true
+ },
+ "771570": {
+  "deadline": "2027-01-15",
+  "start": null,
+  "evidence": "○ 모집 기간: ~2027. 1. 15.(금)",
+  "hasText": true
  }
 }
